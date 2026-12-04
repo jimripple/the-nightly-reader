@@ -10,6 +10,6 @@
     "generate:daily": "node scripts/generate-daily.mjs"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.11.1"
+    "fast-xml-parser": "^5.12.1"
   }
 }
